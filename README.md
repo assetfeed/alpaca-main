@@ -137,6 +137,14 @@ REDIS_CACHE_URL=redis://redis:6379/1
 SECRET_KEY=GENERATE_A_RANDOM_SECRET
 ```
 
+Optional: add an AssetFeed API key to show daily post counts as bars under the daily candles. The key is read by the backend only and never sent to the browser. Without it the chart works as usual and the bars are hidden.
+
+```dotenv
+ASSETFEED_API_KEY=YOUR_ASSETFEED_KEY
+# History depth in days: 3, 7, 14, 30, 90, 180 or 365. Depends on the key. Default 7.
+ASSETFEED_DAYS=7
+```
+
 > Keep `.envs/.env` private — **never commit API credentials or secrets**. Stock data automatically checks SIP entitlement first and falls back to IEX if SIP access is denied.
 
 ### 3. Install & Launch
