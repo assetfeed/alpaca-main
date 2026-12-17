@@ -153,11 +153,11 @@ const PostCountsPanel: React.FC<PostCountsPanelProps> = memo(
         <div
           ref={containerRef}
           className="absolute inset-0"
-          aria-label="Posts per day"
+          aria-label="Posts per day · AssetFeed"
         />
         <div className="pointer-events-none absolute left-3 top-1.5 z-10 flex items-center gap-1.5 font-mono text-[10.5px] tabular-nums">
           <span className="font-bold tracking-tight text-foreground">
-            Posts per day
+            Posts per day · AssetFeed
           </span>
           {legendValue !== null && (
             <span className="font-medium text-foreground">{legendValue}</span>
